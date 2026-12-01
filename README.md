@@ -17,6 +17,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![Profile details](https://raw.githubusercontent.com/Waliddeu/Waliddeu/main/profile-summary-card-output/gotham/0-profile-details.svg)](https://github.com/Waliddeu?tab=repositories)
-![](https://raw.githubusercontent.com/Waliddeu/Waliddeu/main/profile-summary-card-output/gotham/1-repos-per-language.svg)
-![](https://raw.githubusercontent.com/Waliddeu/Waliddeu/main//profile-summary-card-output/gotham/3-stats.svg)
+[![Profile details](https://raw.githubusercontent.com/Waliddeu/Waliddeu/main/profile-summary-card-output/prussian/0-profile-details.svg)](https://github.com/Waliddeu?tab=repositories)
+![](https://raw.githubusercontent.com/Waliddeu/Waliddeu/main/profile-summary-card-output/prussian/1-repos-per-language.svg)
+![](https://raw.githubusercontent.com/Waliddeu/Waliddeu/main//profile-summary-card-output/prussian/3-stats.svg)
